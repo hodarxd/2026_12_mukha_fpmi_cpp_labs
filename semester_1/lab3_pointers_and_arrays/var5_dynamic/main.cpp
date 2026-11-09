@@ -1,5 +1,6 @@
 #include <iostream>
 #include <random>
+#include <cmath>
 
 void input_array(double *arr, int n)
 {
@@ -10,12 +11,11 @@ void input_array(double *arr, int n)
     }
 }
 
-void input_array_random(double *arr, int n)
+void input_array_random(double *arr, int n, std::mt19937 gen)
 {
     double a, b;
     std::cout << "Input range from a to b" << std::endl;
     std::cin >> a >> b;
-    std::mt19937 gen(45218965);
     std::uniform_real_distribution<double> dist(a, b);
     for (int i = 0; i < n; i++)
     {
@@ -33,54 +33,67 @@ void output_array(double *arr, int length)
     std::cout << std::endl;
 }
 
+bool is_target(double val)
+{
+    double ip = std::floor(val);
+    return ip >= 0.0 && ip <= 10.0;
+}
+
 bool var_7(double *arr, int length)
 {
-    int counter = 0;
+    int count = 0;
     for (int i = 0; i < length; i++)
     {
-        int num = static_cast<int>(arr[i]);
-        if (num >= 0 && num <= 10)
+        if (is_target(arr[i]))
         {
-            counter++;
+            count++;
         }
     }
 
-    if (counter > ((length + 1) / 2))
+    int max_even_indices = (length + 1) / 2;
+    if (count > max_even_indices)
     {
-        std::cout << "Cant solve" << std::endl;
+        std::cout << "Cannot solve: too many elements for even indices!" << std::endl;
         return false;
     }
 
-   for (int m = 0; m < counter; m++)
+    if (count == 0)
     {
-        int target_pos = m * 2;
-        
-        int curr_idx = -1;
-        for (int i = target_pos; i < length; i++)
-        {
-            int num = static_cast<int>(arr[i]);
-            if (num >= 0 && num <= 10)
-            {
-                curr_idx = i;
-                break;
-            }
-        }
+        return true;
+    }
 
-        if (curr_idx != -1 && curr_idx > target_pos)
+    int placed = 0;
+    for (int i = 0; i < length; i++)
+    {
+        if (is_target(arr[i]))
         {
-            double temp = arr[curr_idx];
-            for (int k = curr_idx; k > target_pos; k--)
+            double temp = arr[i];
+            for (int j = i; j > placed; j--)
             {
-                arr[k] = arr[k - 1];
+                arr[j] = arr[j - 1];
             }
-            arr[target_pos] = temp;
+            arr[placed] = temp;
+            placed++;
         }
     }
+
+    for (int i = count - 1; i >= 1; i--)
+    {
+        double temp = arr[i];
+        int target_pos = 2 * i;
+        for (int j = i; j < target_pos; j++)
+        {
+            arr[j] = arr[j + 1];
+        }
+        arr[target_pos] = temp;
+    }
+
     return true;
 }
 
 int main()
 {
+    std::mt19937 gen(45218965);
     int n;
     std::cout << "Input size of array" << std::endl;
     std::cin >> n;
@@ -103,7 +116,7 @@ int main()
     }
     else if (choise == 2)
     {
-        input_array_random(arr, n);
+        input_array_random(arr, n, gen);
     }
     else
     {
@@ -119,7 +132,7 @@ int main()
 
     if (success)
     {
-        std::cout << "After ";
+        std::cout << "After  ";
         output_array(arr, n);
     }
 
