@@ -1,0 +1,68 @@
+2026-11-09 19:55:55 | program started
+2026-11-09 19:55:55 | opening file "input.txt"
+2026-11-09 19:55:55 | file "input.txt" has been opened successfully
+2026-11-09 19:55:55 | opening file "output.txt"
+2026-11-09 19:55:55 | file "output.txt" has been opened successfully
+2026-11-09 19:55:55 | reading lines from "input.txt"
+2026-11-09 19:55:55 | line 1: got line: XIV MCMXCIV XX I V X L C D M IV IX XL
+2026-11-09 19:55:55 | line 1: Roman to normal: 14 1994 20 1 5 10 50 100 500 1000 4 9 40
+2026-11-09 19:55:55 | line 1: Sum of even: 3732
+2026-11-09 19:55:55 | line 1: Min: 1 (index 3), Max: 1994 (index 1)
+2026-11-09 19:55:55 | line 1: Changed array: 14 1 20 1994 5 10 50 100 500 1000 4 9 40
+2026-11-09 19:55:55 | line 1: result written to "output.txt"
+2026-11-09 19:55:55 | line 2: got line: XC CD CM XIV XX LV CX CC MM MMXXVI
+2026-11-09 19:55:55 | line 2: Roman to normal: 90 400 900 14 20 55 110 200 2000 2026
+2026-11-09 19:55:55 | line 2: Sum of even: 5760
+2026-11-09 19:55:55 | line 2: Min: 14 (index 3), Max: 2026 (index 9)
+2026-11-09 19:55:55 | line 2: Changed array: 90 400 900 2026 20 55 110 200 2000 14
+2026-11-09 19:55:55 | line 2: result written to "output.txt"
+2026-11-09 19:55:55 | line 3: got line: III VII XII LXV DCC MCC MIV MXV MDX MCMXC
+2026-11-09 19:55:55 | line 3: Roman to normal: 3 7 12 65 700 1200 1004 1015 1510 1990
+2026-11-09 19:55:55 | line 3: Sum of even: 6416
+2026-11-09 19:55:55 | line 3: Min: 3 (index 0), Max: 1990 (index 9)
+2026-11-09 19:55:55 | line 3: Changed array: 1990 7 12 65 700 1200 1004 1015 1510 3
+2026-11-09 19:55:55 | line 3: result written to "output.txt"
+2026-11-09 19:55:55 | line 4: got line: VIII XIX XXIV LII CXI CDL DLI CML MD MMV
+2026-11-09 19:55:55 | line 4: Roman to normal: 8 19 24 52 111 450 551 950 1500 2005
+2026-11-09 19:55:55 | line 4: Sum of even: 2984
+2026-11-09 19:55:55 | line 4: Min: 8 (index 0), Max: 2005 (index 9)
+2026-11-09 19:55:55 | line 4: Changed array: 2005 19 24 52 111 450 551 950 1500 8
+2026-11-09 19:55:55 | line 4: result written to "output.txt"
+2026-11-09 19:55:55 | line 5: got line: VI XIII XXXV LXX CLV CCC DXX MCD MDC MMXX
+2026-11-09 19:55:55 | line 5: Roman to normal: 6 13 35 70 155 300 520 1400 1600 2020
+2026-11-09 19:55:55 | line 5: Sum of even: 5916
+2026-11-09 19:55:55 | line 5: Min: 6 (index 0), Max: 2020 (index 9)
+2026-11-09 19:55:55 | line 5: Changed array: 2020 13 35 70 155 300 520 1400 1600 6
+2026-11-09 19:55:55 | line 5: result written to "output.txt"
+2026-11-09 19:55:55 | line 6: got line: XI XVII XLV LXXX CXC CDV DCCV MXX MDL MMXII
+2026-11-09 19:55:55 | line 6: Roman to normal: 11 17 45 80 190 405 705 1020 1550 2012
+2026-11-09 19:55:55 | line 6: Sum of even: 4852
+2026-11-09 19:55:55 | line 6: Min: 11 (index 0), Max: 2012 (index 9)
+2026-11-09 19:55:55 | line 6: Changed array: 2012 17 45 80 190 405 705 1020 1550 11
+2026-11-09 19:55:55 | line 6: result written to "output.txt"
+2026-11-09 19:55:55 | line 7: got line: XV XXII LIX LXXXVIII CL CCCV DC MCCI MVI MMI
+2026-11-09 19:55:55 | line 7: Roman to normal: 15 22 59 88 150 305 600 1201 1006 2001
+2026-11-09 19:55:55 | line 7: Sum of even: 1866
+2026-11-09 19:55:55 | line 7: Min: 15 (index 0), Max: 2001 (index 9)
+2026-11-09 19:55:55 | line 7: Changed array: 2001 22 59 88 150 305 600 1201 1006 15
+2026-11-09 19:55:55 | line 7: result written to "output.txt"
+2026-11-09 19:55:55 | line 8: got line: II XVI XXIX LXVI CCV CDX DCCC MCV MIX MCMXCIX
+2026-11-09 19:55:55 | line 8: Roman to normal: 2 16 29 66 205 410 800 1105 1009 1999
+2026-11-09 19:55:55 | line 8: Sum of even: 1294
+2026-11-09 19:55:55 | line 8: Min: 2 (index 0), Max: 1999 (index 9)
+2026-11-09 19:55:55 | line 8: Changed array: 1999 16 29 66 205 410 800 1105 1009 2
+2026-11-09 19:55:55 | line 8: result written to "output.txt"
+2026-11-09 19:55:55 | line 9: got line: IX XVIII XLIV LXXV CXXV CDL DCL MXI MDV MMXIV
+2026-11-09 19:55:55 | line 9: Roman to normal: 9 18 44 75 125 450 650 1011 1505 2014
+2026-11-09 19:55:55 | line 9: Sum of even: 3176
+2026-11-09 19:55:55 | line 9: Min: 9 (index 0), Max: 2014 (index 9)
+2026-11-09 19:55:55 | line 9: Changed array: 2014 18 44 75 125 450 650 1011 1505 9
+2026-11-09 19:55:55 | line 9: result written to "output.txt"
+2026-11-09 19:55:55 | line 10: got line: XXV XXX LIV XCIX CLXX CCCXX DXV MCM MDI MMXXIV
+2026-11-09 19:55:55 | line 10: Roman to normal: 25 30 54 99 170 320 515 1900 1501 2024
+2026-11-09 19:55:55 | line 10: Sum of even: 4498
+2026-11-09 19:55:55 | line 10: Min: 25 (index 0), Max: 2024 (index 9)
+2026-11-09 19:55:55 | line 10: Changed array: 2024 30 54 99 170 320 515 1900 1501 25
+2026-11-09 19:55:55 | line 10: result written to "output.txt"
+2026-11-09 19:55:55 | processed lines: 10
+2026-11-09 19:55:55 | program ended with code 0
