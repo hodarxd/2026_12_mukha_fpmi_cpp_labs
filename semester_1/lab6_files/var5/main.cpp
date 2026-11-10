@@ -36,13 +36,41 @@ int rim_to_norm(std::string s)
     std::vector<int> nums(s.size());
     for (size_t i = 0; i < s.size(); i++)
     {
-        if (s[i] == 'I')      { num += 1;    nums[i] = 1; }
-        else if (s[i] == 'V') { num += 5;    nums[i] = 2; }
-        else if (s[i] == 'X') { num += 10;   nums[i] = 3; }
-        else if (s[i] == 'L') { num += 50;   nums[i] = 4; }
-        else if (s[i] == 'C') { num += 100;  nums[i] = 5; }
-        else if (s[i] == 'D') { num += 500;  nums[i] = 6; }
-        else if (s[i] == 'M') { num += 1000; nums[i] = 7; }
+        if (s[i] == 'I')
+        {
+            num += 1;
+            nums[i] = 1;
+        }
+        else if (s[i] == 'V')
+        {
+            num += 5;
+            nums[i] = 2;
+        }
+        else if (s[i] == 'X')
+        {
+            num += 10;
+            nums[i] = 3;
+        }
+        else if (s[i] == 'L')
+        {
+            num += 50;
+            nums[i] = 4;
+        }
+        else if (s[i] == 'C')
+        {
+            num += 100;
+            nums[i] = 5;
+        }
+        else if (s[i] == 'D')
+        {
+            num += 500;
+            nums[i] = 6;
+        }
+        else if (s[i] == 'M')
+        {
+            num += 1000;
+            nums[i] = 7;
+        }
     }
     for (size_t i = 0; i + 1 < s.size(); i++)
     {
@@ -96,7 +124,8 @@ std::string Join(const std::vector<int> &v)
     std::ostringstream oss;
     for (size_t i = 0; i < v.size(); i++)
     {
-        if (i) oss << " ";
+        if (i)
+            oss << " ";
         oss << v[i];
     }
     return oss.str();
@@ -142,7 +171,6 @@ int main()
     }
     Log(lout, "file \"" + out_name + "\" has been opened successfully");
 
-    // --- обработка ---
     const std::string delimeters = " ";
     std::string str;
     int line_no = 0;
@@ -193,7 +221,7 @@ int main()
                 min_ind = i;
             }
         }
-        Log(lout, prefix + "Sum of even: " + std::to_string(sum));
+        Log(lout, prefix + "Sum: " + std::to_string(sum));
         Log(lout, prefix + "Min: " + std::to_string(min_el) + " (index " + std::to_string(min_ind) +
                       "), Max: " + std::to_string(max_el) + " (index " + std::to_string(max_ind) + ")");
 
